@@ -1,0 +1,15 @@
+# Ignore python virtual environments
+.venv/
+venv/
+ENV/
+
+# Ignore node dependencies in both folders
+**/node_modules/
+
+# Ignore environment configuration files
+**/.env
+**/.env.local
+
+# Ignore production builds
+**/build/
+**/dist/

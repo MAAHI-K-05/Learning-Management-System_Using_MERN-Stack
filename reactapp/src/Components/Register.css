@@ -1,0 +1,139 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #eebd64;
+  
+}
+
+.register-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to right, #eebd64, #f2cd74);
+}
+
+.register-card {
+  display: flex;
+  width: 850px;
+  height: 500px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Left Side (Form) */
+.register-left {
+  flex: 1;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.register-left h2 {
+  text-align: center;
+  color: #6b4605;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.register-left form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.register-left input,
+.register-left select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #d1b76e;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.register-left input:focus,
+.register-left select:focus {
+  border-color: #e3b748;
+  box-shadow: 0 0 6px rgba(224, 180, 70, 0.5);
+}
+
+.register-btn {
+  background-color: #d69a1d;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-top: 8px;
+  transition: background 0.3s;
+}
+
+.register-btn:hover {
+  background-color: #c78d18;
+}
+
+.login-text {
+  text-align: center;
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+.login-text a {
+  color: #c17e0c;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-text a:hover {
+  text-decoration: underline;
+}
+
+.error {
+  color: #b71c1c;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Right Side (Branding) */
+.register-right {
+  flex: 1;
+  background: linear-gradient(180deg, #ffdc73, #ffcc4d);
+  color: #5b3e02;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-right h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.register-right p {
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .register-right {
+    padding: 30px 20px;
+  }
+
+  .register-left {
+    padding: 30px 20px;
+  }
+}

@@ -1,0 +1,106 @@
+/* ManageLearningModule.css */
+
+.manage-module-container {
+  background: linear-gradient(135deg, #fff6cc, #ffe680);
+  min-height: 90vh;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.manage-module-container h2 {
+  color: #222;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.manage-module-container p.subtitle {
+  text-align: center;
+  color: #444;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+/* Module list styling */
+.module-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-content: center;
+}
+
+.module-card {
+  background: #fffbee;
+  border: 1px solid #f5dc6e;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.module-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.module-card h3 {
+  color: #222;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.module-card p {
+  color: #555;
+  margin: 4px 0;
+  font-size: 0.95rem;
+}
+
+/* Action buttons */
+.action-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+}
+
+.btn-edit,
+.btn-delete {
+  border: none;
+  padding: 8px 14px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-edit {
+  background: #ffcc00;
+  color: #222;
+}
+
+.btn-edit:hover {
+  background: #e6b800;
+}
+
+.btn-delete {
+  background: #ff6666;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #e04d4d;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .manage-module-container {
+    padding: 25px;
+  }
+  .module-card {
+    padding: 15px;
+  }
+}
